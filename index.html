@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="pagina del index, pagina principal" />
+    <meta name="keywords" content="API, Anime, body, table" />
+    <meta name="author" content="Jesús David Díaz Hoyos">
+    <title>página principal</title>
+    <link rel="stylesheet" href="css/estilos_quiz.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>Implementación de API y Filtrado de búsqueda</h1>
+    </header>
+
+    <main>
+        <section class="control-panel">
+            <h2>Selecciona un Título de Anime:</h2>
+            <select id="select-anime-title" class="combobox">
+                <option value="">Cargando títulos...</option>
+            </select>
+        </section>
+
+        <section class="tabla-panel">
+            <h2>Resultados de Búsqueda</h2>
+            
+            <div id="loading-message">
+                Cargando datos iniciales...
+            </div>
+            
+            <table id="anime-table" class="data-table">
+                <thead>
+                    <tr>
+                        <th>Título en Inglés</th>
+                        <th>Título en Japonés</th>
+                        <th>Imagen</th>
+                        <th>N° Episodios</th>
+                        <th>Duración</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+   
+
+    <script src="js/app_quiz.js" defer></script> 
+</body>
+</html>
